@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ryade Mecibah — Software Engineer & Web Developer</title>
+  <meta name="description" content="Ryade Mecibah — 15 years bridging embedded hardware and modern web development. React, Next.js and technical training.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <nav id="nav">
+    <a href="#top" class="logo">RM<span>_dev</span></a>
+    <div class="nav-links">
+      <a href="#journey">Journey</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#skills">Skills</a>
+      <a href="#training">Training</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a href="#contact" class="nav-cta">Get in touch</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Toggle menu">
+      <span class="nt-bar"></span>
+      <span class="nt-bar"></span>
+      <span class="nt-bar"></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-grid" aria-hidden="true"></div>
+    <nav class="mobile-menu-links">
+      <a href="#journey"><span class="mm-num">01</span>Journey</a>
+      <a href="#expertise"><span class="mm-num">02</span>Expertise</a>
+      <a href="#skills"><span class="mm-num">03</span>Skills</a>
+      <a href="#training"><span class="mm-num">04</span>Training</a>
+      <a href="#contact" class="mm-cta"><span class="mm-num">05</span>Get in touch</a>
+    </nav>
+  </div>
+
+  <header class="hero" id="top">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="wrap">
+      <p class="eyebrow">Available for new projects</p>
+      <h1>15 years bridging<br><span class="accent">hardware</span> and the <span class="accent">web</span>.</h1>
+      <p class="hero-sub">Ryade Mecibah — baseband validation engineer turned JavaScript / Next.js developer and independent trainer. From the chip to the browser, same rigor, same attention to detail.</p>
+      <div class="hero-actions">
+        <a href="#journey" class="btn-primary">See the journey</a>
+        <a href="#contact" class="btn-secondary">Discuss a project</a>
+      </div>
+      <div class="trace-wrap">
+        <svg width="100%" height="90" viewBox="0 0 1000 90" preserveAspectRatio="none" role="img" aria-label="Signal trace illustration" style="display:block; max-width:900px;">
+          <path id="trace-path" d="M0,45 L60,45 L80,15 L110,75 L140,45 L200,45 L215,20 L235,70 L255,45 L320,45
+            C 420,45 460,45 520,45 C 600,45 620,20 660,20 C 700,20 700,45 740,45 L1000,45"
+            fill="none" stroke="#4FD8C4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="journey">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-num">01 — Timeline</p>
+          <h2 class="section-title">A career shaped like a signal trace</h2>
+          <p class="section-desc">From validating GSM chips to training web developers — each step fed into the next.</p>
+        </div>
+        <div class="timeline reveal">
+          <span class="t-runner" aria-hidden="true"></span>
+          <ol class="t-list">
+            <li class="t-item active" data-index="0">
+              <div class="t-icon web" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v10l-8 4-8-4V7l8-4z"/><path d="M12 3v18M4 7l8 4 8-4"/></svg>
+              </div>
+              <span class="t-dot" aria-hidden="true"></span>
+              <div class="t-body">
+                <button class="t-header" aria-expanded="true" aria-controls="t-panel-0" id="t-header-0">
+                  <span class="t-year">Since 2020</span>
+                  <span class="t-role">Independent trainer</span>
+                  <span class="t-org">Ganapati</span>
+                  <svg class="t-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+                <div class="t-panel" id="t-panel-0" role="region" aria-labelledby="t-header-0">
+                  <div class="t-panel-inner">
+                    <div class="t-logo" data-fallback="GP">
+                      <img src="images/ganapati.jpg" alt="Ganapati logo" loading="lazy">
+                    </div>
+                    <div class="t-content">
+                      <p class="t-desc">Sharing 15 years of hands-on experience through technical training sessions.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="t-item" data-index="1">
+              <div class="t-icon web" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13 6l-2 12"/></svg>
+              </div>
+              <span class="t-dot" aria-hidden="true"></span>
+              <div class="t-body">
+                <button class="t-header" aria-expanded="false" aria-controls="t-panel-1" id="t-header-1">
+                  <span class="t-year">2020 — present</span>
+                  <span class="t-role">JavaScript / React / Next.js developer</span>
+                  <span class="t-org">Independent web agency</span>
+                  <svg class="t-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+                <div class="t-panel" id="t-panel-1" role="region" aria-labelledby="t-header-1">
+                  <div class="t-panel-inner">
+                    <div class="t-logo" data-fallback="WA">
+                      <img src="images/web-agency.jpg" alt="Independent web agency logo" loading="lazy">
+                    </div>
+                    <div class="t-content">
+                      <p class="t-desc">Designing custom websites and applications, from prototype to deployment.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="t-item" data-index="2">
+              <div class="t-icon legacy" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="3.5"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M15 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <span class="t-dot" aria-hidden="true"></span>
+              <div class="t-body">
+                <button class="t-header" aria-expanded="false" aria-controls="t-panel-2" id="t-header-2">
+                  <span class="t-year">2015 — 2018</span>
+                  <span class="t-role">International team manager</span>
+                  <span class="t-org">Intel · Brandt</span>
+                  <svg class="t-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+                <div class="t-panel" id="t-panel-2" role="region" aria-labelledby="t-header-2">
+                  <div class="t-panel-inner">
+                    <div class="t-logo" data-fallback="IB">
+                      <img src="images/intel-brandt.jpg" alt="Intel and Brandt logo" loading="lazy">
+                    </div>
+                    <div class="t-content">
+                      <p class="t-desc">Leading teams across multiple countries, coordinating embedded projects.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="t-item" data-index="3">
+              <div class="t-icon legacy" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>
+              </div>
+              <span class="t-dot" aria-hidden="true"></span>
+              <div class="t-body">
+                <button class="t-header" aria-expanded="false" aria-controls="t-panel-3" id="t-header-3">
+                  <span class="t-year">2008 — 2015</span>
+                  <span class="t-role">Baseband validation engineer</span>
+                  <span class="t-org">Infineon Technologies</span>
+                  <svg class="t-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+                <div class="t-panel" id="t-panel-3" role="region" aria-labelledby="t-header-3">
+                  <div class="t-panel-inner">
+                    <div class="t-logo" data-fallback="IFX">
+                      <img src="images/infineon.jpg" alt="Infineon Technologies logo" loading="lazy">
+                    </div>
+                    <div class="t-content">
+                      <p class="t-desc">GSM chip validation, low-level protocol and audio debugging, full software test cycle.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="expertise">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-num">02 — Stack</p>
+          <h2 class="section-title">Two worlds, one standard</h2>
+          <p class="section-desc">Embedded heritage brings the rigor; the web brings the speed of execution.</p>
+        </div>
+        <div class="expertise-grid reveal">
+          <div class="exp-card">
+            <p class="exp-tag legacy">Embedded heritage</p>
+            <ul class="exp-list">
+              <li>GSM protocol</li><li>Low-level debugging</li><li>Embedded audio</li>
+              <li>Test cycle / STLC</li><li>Team management</li>
+            </ul>
+          </div>
+          <div class="exp-card">
+            <p class="exp-tag web">Web development</p>
+            <ul class="exp-list">
+              <li>React</li><li>Next.js</li><li>React Native / Expo</li>
+              <li>Firebase</li><li>Tailwind CSS</li><li>AWS / Bedrock</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-num">03 — Skills</p>
+          <h2 class="section-title">What I bring, beyond the code</h2>
+          <p class="section-desc">A broad technical base and a method shaped by 15 years in demanding environments.</p>
+        </div>
+        <div class="skills-grid reveal">
+          <div class="exp-card">
+            <p class="exp-tag web">Languages & frameworks</p>
+            <ul class="exp-list">
+              <li>JavaScript</li><li>TypeScript</li><li>React</li><li>Next.js</li><li>React Native / Expo</li>
+            </ul>
+          </div>
+          <div class="exp-card">
+            <p class="exp-tag web">Tools & platforms</p>
+            <ul class="exp-list">
+              <li>Firebase</li><li>AWS / Bedrock</li><li>Git</li><li>Zustand</li><li>Tailwind CSS</li>
+            </ul>
+          </div>
+          <div class="exp-card">
+            <p class="exp-tag legacy">Soft skills</p>
+            <ul class="exp-list">
+              <li>Leadership</li><li>Coaching</li><li>Communication</li><li>Problem solving</li><li>Teamwork</li>
+            </ul>
+          </div>
+          <div class="exp-card">
+            <p class="exp-tag legacy">Languages</p>
+            <ul class="exp-list">
+              <li>French</li><li>English</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="training">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-num">04 — Training</p>
+          <h2 class="section-title">Passing on what was learned in the field</h2>
+        </div>
+        <div class="reveal">
+          <div class="formation-row">
+            <div>
+              <p class="f-title">Excel & office software training</p>
+              <p class="f-desc">Tailored sessions for companies, built around practical use cases.</p>
+            </div>
+            <p class="f-meta">Ganapati</p>
+          </div>
+          <div class="formation-row">
+            <div>
+              <p class="f-title">JavaScript / React introduction</p>
+              <p class="f-desc">Introduction to modern front-end development for technical teams.</p>
+            </div>
+            <p class="f-meta">Independent</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact-box reveal">
+          <h2 class="contact-title">Got a project in mind?</h2>
+          <p class="contact-desc">Web development, mobile applications or technical training — let's talk about what you need.</p>
+          <div class="contact-actions">
+            <a href="mailto:contact@ryade-mecibah.com" class="btn-primary">Send a message</a>
+            <a href="https://fr.linkedin.com/in/ryad-mecibah-11785739" class="btn-secondary" target="_blank" rel="noopener">View on LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>RYADE MECIBAH — © <span id="year"></span> — BUILT WITH HTML, CSS & JS</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
